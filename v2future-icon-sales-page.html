@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Icon AI Guide - Meet Your Future Self | Happy Diva Icon</title>
+    <meta name="description" content="A personalized AI conversation with the grounded, emotionally intelligent version of yourself from the future. Instant clarity without coaching or advice.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --hermes-orange: #FD7230;
+            --carbon-black: #222222;
+            --shadow-grey: #272932;
+            --light-bronze: #D8A47F;
+            --terracotta: #EB4828;
+            --cream: #FAF9F6;
+            --pure-white: #FFFFFF;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--carbon-black);
+            background: var(--pure-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        .serif-accent {
+            font-family: 'Libre Baskerville', serif;
+        }
+        
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: var(--pure-white);
+            border-bottom: 1px solid rgba(253, 114, 48, 0.1);
+            padding: 20px 0;
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+        
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .logo {
+            height: 50px;
+            width: auto;
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--carbon-black);
+            position: relative;
+            overflow: hidden;
+            padding: 140px 40px 80px;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(253, 114, 48, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(216, 164, 127, 0.1) 0%, transparent 50%);
+            animation: pulse 8s ease-in-out infinite alternate;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            color: var(--hermes-orange);
+            font-size: 14px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 500;
+            margin-bottom: 30px;
+            animation: fadeSlideDown 1s ease-out;
+        }
+        
+        @keyframes fadeSlideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero h1 {
+            font-size: clamp(48px, 8vw, 88px);
+            color: var(--pure-white);
+            margin-bottom: 30px;
+            font-weight: 300;
+            line-height: 1.1;
+            animation: fadeSlideUp 1s ease-out 0.2s backwards;
+        }
+        
+        @keyframes fadeSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero h1 .highlight {
+            color: var(--hermes-orange);
+            font-weight: 600;
+        }
+        
+        .hero-subtitle {
+            font-size: clamp(18px, 2.5vw, 24px);
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 40px;
+            line-height: 1.6;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeSlideUp 1s ease-out 0.4s backwards;
+        }
+        
+        .hero-features {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+            animation: fadeSlideUp 1s ease-out 0.6s backwards;
+        }
+        
+        .hero-feature {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .hero-feature::before {
+            content: '●';
+            color: var(--hermes-orange);
+            font-size: 12px;
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 20px 50px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary {
+            background: var(--hermes-orange);
+            color: var(--pure-white);
+            border: 2px solid var(--hermes-orange);
+            animation: fadeSlideUp 1s ease-out 0.8s backwards;
+        }
+        
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: var(--terracotta);
+            transform: translate(-50%, -50%);
+            transition: width 0.4s ease, height 0.4s ease;
+            z-index: 0;
+            border-radius: 50%;
+        }
+        
+        .btn-primary:hover::before {
+            width: 300%;
+            height: 300%;
+        }
+        
+        .btn-primary span {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(253, 114, 48, 0.4);
+        }
+        
+        .price-display {
+            margin-top: 30px;
+            animation: fadeSlideUp 1s ease-out 1s backwards;
+        }
+        
+        .price-strike {
+            font-size: 28px;
+            color: rgba(255, 255, 255, 0.4);
+            text-decoration: line-through;
+            margin-right: 15px;
+        }
+        
+        .price-current {
+            font-size: 56px;
+            color: var(--hermes-orange);
+            font-weight: 700;
+            font-family: 'Cormorant Garamond', serif;
+        }
+        
+        .price-label {
+            display: block;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 14px;
+            margin-top: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        /* Sections */
+        section {
+            padding: 120px 40px;
+            position: relative;
+        }
+        
+        .section-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+        
+        .section-header h2 {
+            font-size: clamp(40px, 6vw, 64px);
+            color: var(--carbon-black);
+            margin-bottom: 20px;
+        }
+        
+        .section-header .highlight {
+            color: var(--hermes-orange);
+        }
+        
+        .section-header p {
+            font-size: clamp(18px, 2vw, 22px);
+            color: rgba(34, 34, 34, 0.7);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        /* What Is Section */
+        .what-is {
+            background: var(--cream);
+        }
+        
+        .what-is-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+        
+        .what-is-content h3 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            color: var(--carbon-black);
+        }
+        
+        .what-is-content p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: rgba(34, 34, 34, 0.8);
+            margin-bottom: 20px;
+        }
+        
+        .what-is-image {
+            position: relative;
+            height: 500px;
+            background: var(--shadow-grey);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .what-is-image::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(253, 114, 48, 0.2) 0%, transparent 100%);
+        }
+        
+        .feature-boxes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-box {
+            padding: 40px;
+            background: var(--pure-white);
+            border: 1px solid rgba(253, 114, 48, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-box:hover {
+            transform: translateY(-5px);
+            border-color: var(--hermes-orange);
+            box-shadow: 0 10px 30px rgba(253, 114, 48, 0.1);
+        }
+        
+        .feature-icon {
+            font-size: 32px;
+            color: var(--hermes-orange);
+            margin-bottom: 20px;
+        }
+        
+        .feature-box h4 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--carbon-black);
+        }
+        
+        .feature-box p {
+            font-size: 16px;
+            color: rgba(34, 34, 34, 0.7);
+            line-height: 1.6;
+        }
+        
+        /* Who Section */
+        .who-section {
+            background: var(--shadow-grey);
+            color: var(--pure-white);
+        }
+        
+        .who-section .section-header h2 {
+            color: var(--pure-white);
+        }
+        
+        .who-section .section-header p {
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .avatar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+        
+        .avatar-card {
+            padding: 40px 30px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(253, 114, 48, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .avatar-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: var(--hermes-orange);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(253, 114, 48, 0.2);
+        }
+        
+        .avatar-card h3 {
+            font-size: 24px;
+            color: var(--hermes-orange);
+            margin-bottom: 15px;
+        }
+        
+        .avatar-card p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        
+        /* Process Section */
+        .process-section {
+            background: var(--cream);
+        }
+        
+        .process-steps {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .process-step {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 60px;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            flex-shrink: 0;
+            width: 80px;
+            height: 80px;
+            background: var(--hermes-orange);
+            color: var(--pure-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: 700;
+            font-family: 'Cormorant Garamond', serif;
+        }
+        
+        .step-content h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: var(--carbon-black);
+        }
+        
+        .step-content p {
+            font-size: 18px;
+            color: rgba(34, 34, 34, 0.7);
+            line-height: 1.8;
+        }
+        
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 80px;
+            flex-wrap: wrap;
+        }
+        
+        .trust-badge {
+            text-align: center;
+            color: rgba(34, 34, 34, 0.6);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .trust-badge::before {
+            content: '✓';
+            display: block;
+            font-size: 32px;
+            color: var(--hermes-orange);
+            margin-bottom: 10px;
+        }
+        
+        /* Before/After Section */
+        .before-after {
+            background: var(--pure-white);
+        }
+        
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .comparison-column h3 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .no-more h3 {
+            color: rgba(34, 34, 34, 0.5);
+        }
+        
+        .instead h3 {
+            color: var(--hermes-orange);
+        }
+        
+        .comparison-list {
+            list-style: none;
+        }
+        
+        .comparison-list li {
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(34, 34, 34, 0.1);
+            font-size: 17px;
+            line-height: 1.6;
+        }
+        
+        .no-more li {
+            color: rgba(34, 34, 34, 0.6);
+        }
+        
+        .no-more li::before {
+            content: '—';
+            margin-right: 15px;
+            color: rgba(34, 34, 34, 0.3);
+        }
+        
+        .instead li {
+            color: var(--carbon-black);
+        }
+        
+        .instead li::before {
+            content: '→';
+            margin-right: 15px;
+            color: var(--hermes-orange);
+            font-weight: 700;
+        }
+        
+        /* Why I Created This Section */
+        .why-created {
+            background: var(--cream);
+        }
+        
+        .creator-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+        
+        .creator-image {
+            position: relative;
+            height: 500px;
+            background: var(--shadow-grey);
+            border-radius: 4px;
+            overflow: hidden;
+            border: 4px solid var(--hermes-orange);
+        }
+        
+        .creator-image::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(253, 114, 48, 0.15) 0%, transparent 100%);
+        }
+        
+        .creator-content h2 {
+            font-size: 48px;
+            color: var(--carbon-black);
+            margin-bottom: 30px;
+        }
+        
+        .creator-badge {
+            display: inline-block;
+            color: var(--hermes-orange);
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: 20px;
+            border: 2px solid var(--hermes-orange);
+            padding: 8px 20px;
+        }
+        
+        .creator-content p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: rgba(34, 34, 34, 0.85);
+            margin-bottom: 25px;
+        }
+        
+        .signature {
+            margin-top: 40px;
+            font-family: 'Libre Baskerville', serif;
+            font-size: 32px;
+            color: var(--hermes-orange);
+            font-style: italic;
+        }
+        
+        /* Experience Section */
+        .experience-section {
+            background: var(--shadow-grey);
+            color: var(--pure-white);
+            text-align: center;
+        }
+        
+        .experience-section .section-header h2 {
+            color: var(--pure-white);
+        }
+        
+        .experience-section .section-header p {
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .experience-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .experience-content p {
+            font-size: 20px;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 30px;
+        }
+        
+        .not-list {
+            text-align: left;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid var(--hermes-orange);
+        }
+        
+        .not-list h4 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: var(--hermes-orange);
+        }
+        
+        .not-list ul {
+            list-style: none;
+        }
+        
+        .not-list li {
+            padding: 10px 0;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 16px;
+        }
+        
+        .not-list li::before {
+            content: '×';
+            margin-right: 15px;
+            color: rgba(255, 255, 255, 0.4);
+            font-weight: 700;
+        }
+        
+        /* Value Stack Section */
+        .value-stack {
+            background: var(--cream);
+        }
+        
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .value-item {
+            padding: 40px;
+            background: var(--pure-white);
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .value-item:hover {
+            border-color: var(--hermes-orange);
+            transform: translateY(-5px);
+        }
+        
+        .value-item h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--carbon-black);
+        }
+        
+        .value-item p {
+            font-size: 16px;
+            color: rgba(34, 34, 34, 0.7);
+            line-height: 1.6;
+        }
+        
+        .bonus-banner {
+            background: var(--hermes-orange);
+            color: var(--pure-white);
+            padding: 20px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin: 60px 0;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: var(--carbon-black);
+            color: var(--pure-white);
+            text-align: center;
+        }
+        
+        .cta-box {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 60px;
+            background: rgba(253, 114, 48, 0.1);
+            border: 2px solid var(--hermes-orange);
+        }
+        
+        .cta-box h2 {
+            font-size: 48px;
+            color: var(--pure-white);
+            margin-bottom: 20px;
+        }
+        
+        .cta-box p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+        
+        .cta-box .btn-primary {
+            background: var(--hermes-orange);
+            border-color: var(--hermes-orange);
+        }
+        
+        .cta-box .btn-primary:hover {
+            background: var(--terracotta);
+            border-color: var(--terracotta);
+        }
+        
+        .cta-box .price-current {
+            color: var(--hermes-orange);
+        }
+        
+        .value-checklist {
+            text-align: left;
+            margin: 40px 0;
+            display: inline-block;
+        }
+        
+        .value-checklist li {
+            padding: 12px 0;
+            font-size: 17px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .value-checklist li::before {
+            content: '✓';
+            margin-right: 15px;
+            color: var(--hermes-orange);
+            font-weight: 700;
+        }
+        
+        .guarantee-box {
+            margin-top: 40px;
+            padding: 30px;
+            background: rgba(253, 114, 48, 0.15);
+            border: 1px solid rgba(253, 114, 48, 0.3);
+        }
+        
+        .guarantee-box h4 {
+            font-size: 20px;
+            color: var(--hermes-orange);
+            margin-bottom: 15px;
+        }
+        
+        .guarantee-box p {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.85);
+            margin: 0;
+        }
+        
+        /* FAQ Section */
+        .faq-section {
+            background: var(--pure-white);
+        }
+        
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 30px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(34, 34, 34, 0.1);
+        }
+        
+        .faq-question {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--carbon-black);
+            margin-bottom: 15px;
+            font-family: 'Cormorant Garamond', serif;
+        }
+        
+        .faq-answer {
+            font-size: 17px;
+            color: rgba(34, 34, 34, 0.7);
+            line-height: 1.8;
+        }
+        
+        .faq-contact {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 18px;
+            color: rgba(34, 34, 34, 0.6);
+        }
+        
+        .faq-contact a {
+            color: var(--hermes-orange);
+            text-decoration: none;
+            border-bottom: 1px solid var(--hermes-orange);
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            background: var(--cream);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+        
+        .testimonial-card {
+            padding: 40px;
+            background: var(--pure-white);
+            border-left: 4px solid var(--hermes-orange);
+            position: relative;
+        }
+        
+        .testimonial-category {
+            font-size: 12px;
+            color: var(--hermes-orange);
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-quote {
+            font-size: 17px;
+            line-height: 1.8;
+            color: var(--carbon-black);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-author {
+            font-size: 15px;
+            color: rgba(34, 34, 34, 0.6);
+        }
+        
+        .testimonial-author strong {
+            color: var(--carbon-black);
+            font-weight: 600;
+        }
+        
+        /* Final CTA */
+        .final-cta {
+            background: var(--shadow-grey);
+            color: var(--pure-white);
+            text-align: center;
+            padding: 100px 40px;
+        }
+        
+        .final-cta h2 {
+            font-size: clamp(40px, 6vw, 64px);
+            color: var(--pure-white);
+            margin-bottom: 30px;
+        }
+        
+        .final-cta .highlight {
+            color: var(--hermes-orange);
+        }
+        
+        .final-cta p {
+            font-size: 22px;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 50px;
+        }
+        
+        .final-cta .btn-primary {
+            background: var(--hermes-orange);
+            border-color: var(--hermes-orange);
+        }
+        
+        .final-cta .btn-primary:hover {
+            background: var(--terracotta);
+            border-color: var(--terracotta);
+        }
+        
+        .final-cta .price-current {
+            color: var(--hermes-orange);
+        }
+        
+        .final-cta .price-label {
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .trust-elements {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .trust-element {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .trust-element::before {
+            content: '✓';
+            margin-right: 8px;
+            color: var(--hermes-orange);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--carbon-black);
+            color: rgba(255, 255, 255, 0.5);
+            padding: 60px 40px 40px;
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        
+        footer p {
+            margin-bottom: 20px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .footer-links {
+            margin-top: 30px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--hermes-orange);
+        }
+        
+        .copyright {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.4);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 140px 20px 60px;
+            }
+            
+            section {
+                padding: 80px 20px;
+            }
+            
+            .what-is-grid,
+            .comparison-grid,
+            .creator-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .creator-image {
+                height: 400px;
+            }
+            
+            .process-step {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .step-number {
+                width: 60px;
+                height: 60px;
+                font-size: 24px;
+            }
+            
+            .cta-box {
+                padding: 40px 30px;
+            }
+            
+            .header-content {
+                padding: 0 20px;
+            }
+            
+            .logo {
+                height: 40px;
+            }
+        }
+        
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='200' fill='%23FD7230'%3EHDI%3C/text%3E%3C/svg%3E" alt="Happy Diva Icon" class="logo">
+            <!-- REPLACE THE ABOVE WITH YOUR ACTUAL LOGO IMAGE:
+            <img src="your-logo.png" alt="Happy Diva Icon" class="logo">
+            -->
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">For Women Founders, Creators & High-Achievers</div>
+            <h1>Meet Your <span class="highlight">Future Self</span></h1>
+            <p class="hero-subtitle">
+                A personalized AI conversation with the grounded, emotionally intelligent version of yourself from the future. Instant clarity without coaching, advice, or motivational talk.
+            </p>
+            <div class="hero-features">
+                <div class="hero-feature">Works with your own ChatGPT</div>
+                <div class="hero-feature">Instant access</div>
+                <div class="hero-feature">30-day guarantee</div>
+            </div>
+            <a href="#order" class="btn btn-primary"><span>Meet Your Future Icon</span></a>
+            <div class="price-display">
+                <span class="price-strike">$97</span>
+                <span class="price-current">$11</span>
+                <span class="price-label">Limited Launch Pricing</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Is This -->
+    <section class="what-is">
+        <div class="section-content">
+            <div class="section-header">
+                <h2>What Is <span class="highlight">Future Icon AI Guide</span>?</h2>
+                <p>A conversation with the version of you who's already figured it out.</p>
+            </div>
+            
+            <div class="what-is-grid">
+                <div class="what-is-content">
+                    <h3>Not Therapy. Not Coaching. Just You.</h3>
+                    <p>
+                        Future Icon AI Guide is a personalized conversational experience that lets you speak with a grounded, emotionally intelligent version of yourself from the future.
+                    </p>
+                    <p>
+                        It responds with clarity, calm perspective, and lived wisdom—without coaching, diagnosing, or motivational talk. Just the voice of someone who already walked your path and came out whole.
+                    </p>
+                    <p>
+                        The experience adapts to you over time, creating an ongoing, private dialogue designed to support self-trust, meaningful decisions, and a sense of ease in everyday life.
+                    </p>
+                </div>
+                <div class="what-is-image">
+                    <!-- Placeholder for cinematic image -->
+                </div>
+            </div>
+            
+            <div class="feature-boxes">
+                <div class="feature-box">
+                    <div class="feature-icon">→</div>
+                    <h4>Trained on YOUR Vision</h4>
+                    <p>Your values, goals, and voice—not generic advice from someone else's playbook.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">◉</div>
+                    <h4>Speaks AS Your Future Self</h4>
+                    <p>From the perspective of the version of you who already created what you're building toward.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">✧</div>
+                    <h4>Daily Alignment</h4>
+                    <p>Stay focused and in motion with guidance that fits your life and honors your brilliance.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">×</div>
+                    <h4>It's NOT:</h4>
+                    <p>Advice from a stranger • Generic productivity fluff • Another app you'll forget to use</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who This Is For -->
+    <section class="who-section">
+        <div class="section-content">
+            <div class="section-header">
+                <h2>Who Is This For?</h2>
+            </div>
+            
+            <div class="avatar-grid">
+                <div class="avatar-card">
+                    <h3>Entrepreneurs & Leaders</h3>
+                    <p>Who feel spread thin, pulled in too many directions, and crave crystal-clear focus</p>
+                </div>
+                <div class="avatar-card">
+                    <h3>Creators & Artists</h3>
+                    <p>Who struggle with consistency, resistance, or staying aligned with their vision</p>
+                </div>
+                <div class="avatar-card">
+                    <h3>High-Performers</h3>
+                    <p>Who are "good at everything" but still feel like something's missing</p>
+                </div>
+                <div class="avatar-card">
+                    <h3>Anyone</h3>
+                    <p>Who's tired of advice that doesn't align with how they actually think, work, or dream</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="process-section">
+        <div class="section-content">
+            <div class="section-header">
+                <h2>Here's How It Works</h2>
+                <p>Access your future self in minutes, not hours</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Get Instant Access</h3>
+                        <p>After purchase, receive your private link via email. Click and you're in.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Start the Conversation</h3>
+                        <p>Your Future Icon is ready to talk. No setup, no training—just open and begin.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Ask What You Need</h3>
+                        <p>Clarity on a decision. Perspective on a challenge. Grounding when you're overwhelmed.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Return Anytime</h3>
+                        <p>Bookmark your link. Use it daily for 5 minutes or deep-dive for an hour. Your choice.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="trust-badges">
+                <div class="trust-badge">No Tech Skills Needed</div>
+                <div class="trust-badge">No Paid Subscriptions Required</div>
+                <div class="trust-badge">Works with Free ChatGPT</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After -->
+    <section class="before-after">
+        <div class="section-content">
+            <div class="section-header">
+                <h2>What This Means For You</h2>
+            </div>
+            
+            <div class="comparison-grid">
+                <div class="comparison-column no-more">
+                    <h3>No More</h3>
+                    <ul class="comparison-list">
+                        <li>Getting stuck in decision paralysis or overwhelm</li>
+                        <li>Taking generic advice from coaches who don't know your wiring</li>
+                        <li>Wondering if you'll ever "feel consistent" or confident</li>
+                        <li>Guessing what your next aligned move should be</li>
+                    </ul>
+                </div>
+                <div class="comparison-column instead">
+                    <h3>Instead You'll Get</h3>
+                    <ul class="comparison-list">
+                        <li>Clear direction from the version of you that matters most</li>
+                        <li>Feel like you're being mentored by your future, held accountable with love</li>
+                        <li>A self-leadership system that works with your brilliance</li>
+                        <li>More traction, more momentum—less burnout</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why I Created This -->
+    <section class="why-created">
+        <div class="section-content">
+            <div class="creator-grid">
+                <div class="creator-image">
+                    <!-- ADD YOUR PHOTO HERE - femme-bald with bow-tie -->
+                    <!-- <img src="your-photo.jpg" alt="Luxury Grandma of AI" style="width: 100%; height: 100%; object-fit: cover;"> -->
+                </div>
+                <div class="creator-content">
+                    <div class="creator-badge">The Luxury Grandma of AI™</div>
+                    <h2>Why I Created This</h2>
+                    
+                    <p>For years, I've watched brilliant women—founders, creators, high-achievers—stuck in the same exhausting cycle: overthinking, second-guessing, searching for permission from everyone except the one person who actually knows what's right for them.</p>
+                    
+                    <p>You know who that person is, don't you? Your future self. The version of you who's already navigated this exact moment and came out the other side intact.</p>
+                    
+                    <p>The problem? She's been rather difficult to reach. Until now.</p>
+                    
+                    <p>I created Future Icon AI Guide because I was tired of watching women with extraordinary potential settle for mediocre advice from people who hadn't walked a mile in their Louboutins. Or their Converse. Or their barefoot-in-the-backyard-because-shoes-are-a-social-construct energy.</p>
+                    
+                    <p>This isn't therapy. It's not coaching. It's certainly not another meditation app telling you to "just breathe, darling."</p>
+                    
+                    <p>It's a mirror. A mentor. A conversation with the only person qualified to guide you through your life: <em>you</em>.</p>
+                    
+                    <p>I bring the AI. You bring the brilliance. Together, we cut through the noise and get you back to building something iconic.</p>
+                    
+                    <p>Because honestly? The world has enough generic advice. What it needs is more women who trust themselves enough to move forward without asking permission.</p>
+                    
+                    <div class="signature">The Luxury Grandma of AI™</div>
+                    <p style="font-size: 14px; color: rgba(34, 34, 34, 0.6); margin-top: 10px;">Femme-bald. Bow-tie wearing. Silicon Valley born. Neuro-spicy approved. 🎀</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Experience -->
+    <section class="experience-section">
+        <div class="section-content">
+            <div class="section-header">
+                <h2>This Is Your <span class="highlight">Future Self</span></h2>
+                <p>Speaking from the place where you've already arrived</p>
+            </div>
+            
+            <div class="experience-content">
+                <p>
+                    Your Future Icon doesn't give you advice. It doesn't fix you or push you to be better. 
+                    It simply speaks from a stable, lived future perspective where clarity, self-trust, and ease are already normal.
+                </p>
+                <p>
+                    This is the voice of someone who already made the hard decisions. Who already navigated the uncertainty. 
+                    Who already became who you're becoming.
+                </p>
+                
+                <div class="not-list">
+                    <h4>What This Is NOT:</h4>
+                    <ul>
+                        <li>A therapist, counselor, or mental-health professional</li>
+                        <li>A coach, mentor, or accountability partner</li>
+                        <li>A self-help, productivity, or motivational tool</li>
+                        <li>An advice engine that tells you what you should do</li>
+                        <li>A manifestation or "high-vibration" guide</li>
+                        <li>Generic affirmations or role-playing character</li>
+                    </ul>
+                </div>
+                
+                <p style="font-size: 24px; margin-top: 50px;">
+                    It's <span style="color: var(--hermes-orange); font-weight: 600;">your highest self</span>, turned into a tool that helps you lead yourself—every day.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included -->
+    <section class="value-stack">
+        <div class="section-content">
+            <div class="section-header">
+                <h2>Everything You Get Today</h2>
+            </div>
+            
+            <div class="value-grid">
+                <div class="value-item">
+                    <h3>Future Icon AI Guide</h3>
+                    <p>Instant access to your personalized AI conversation with your future self.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Private & Secure</h3>
+                    <p>Your conversations are completely private. No one sees them but you.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Works Anywhere</h3>
+                    <p>Access from laptop, phone, tablet—wherever you need clarity.</p>
+                </div>
+                <div class="value-item">
+                    <h3>No Expiration</h3>
+                    <p>One payment. Lifetime access. Use it for years to come.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Instant Access</h3>
+                    <p>No setup required. Click your link and start talking to your future self immediately.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Evolves With You</h3>
+                    <p>The more you use it, the more aligned the conversation becomes.</p>
+                </div>
+            </div>
+            
+            <div class="bonus-banner">
+                Plus Bonus Training
+            </div>
+            
+            <div class="value-grid">
+                <div class="value-item">
+                    <h3>Well-Formed Outcome Process</h3>
+                    <p>Advanced goal structuring framework combining NLP principles with Human Design insights—designed specifically for high-achievers who think differently.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main CTA / Order Section -->
+    <section class="cta-section" id="order">
+        <div class="section-content">
+            <div class="cta-box">
+                <h2>Meet Your Future Icon</h2>
+                <p>Get instant access to Future Icon AI Guide—your personal conversation with the version of you who's already figured it out.</p>
+                
+                <div class="price-display">
+                    <span class="price-strike">$97</span>
+                    <span class="price-current">$11</span>
+                    <span class="price-label">One-Time Payment • Lifetime Access</span>
+                </div>
+                
+                <ul class="value-checklist">
+                    <li>Complete AI Guide System</li>
+                    <li>Instant Access Link</li>
+                    <li>Well-Formed Outcome Process (NLP + Human Design)</li>
+                    <li>Lifetime Access</li>
+                    <li>Private & Secure</li>
+                </ul>
+                
+                <a href="#" class="btn btn-primary"><span>Access It Now — Just $11</span></a>
+                
+                <!-- ORDER FORM INTEGRATION GOES HERE -->
+                <!-- Replace the above button with your GoHighLevel order form embed -->
+                
+                <div class="guarantee-box">
+                    <h4>30-Day Money-Back Guarantee</h4>
+                    <p>If it doesn't help you get more focused, aligned, and consistent in the next 30 days—email us for a full refund. No questions asked. Keep the training.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="section-content">
+            <div class="section-header">
+                <h2>Common Questions</h2>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">What exactly is Future Icon AI Guide and how does it work?</div>
+                    <div class="faq-answer">It's a personalized AI conversation with your future self—the version of you who's already navigated what you're going through. You get a private link, click it, and start talking. It responds with clarity, perspective, and wisdom from that future place.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Do I need any tech skills or AI experience?</div>
+                    <div class="faq-answer">Nope. If you can click a link and type, you're set. It works right in your browser—no downloads, no complicated setup.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">How long does it take to get started?</div>
+                    <div class="faq-answer">Instant. After purchase, you'll get an email with your access link. Click it and you're talking to your future self immediately.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Which AI platform does this work with?</div>
+                    <div class="faq-answer">It works with ChatGPT—both the free version and ChatGPT Plus. You'll get detailed instructions on how to access it optimally.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Can I update or change my Future Icon as I grow?</div>
+                    <div class="faq-answer">Yes. Your Future Icon evolves naturally through your conversations. As you grow and change, the dialogue shifts with you.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">What if it doesn't work for me?</div>
+                    <div class="faq-answer">You're covered by a 30-day money-back guarantee. If it doesn't shift something for you, email us and we'll refund you. No hassle. Keep the training.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">What makes this different from journaling or goal-setting apps?</div>
+                    <div class="faq-answer">Those tools help you plan. This helps you embody. It talks back. It evolves. It speaks in your own voice from your future identity. It's not about tracking—it's about becoming.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Is this a subscription?</div>
+                    <div class="faq-answer">No. One-time payment of $11 during launch. Lifetime access to everything.</div>
+                </div>
+            </div>
+            
+            <div class="faq-contact">
+                Still have questions? <a href="mailto:hello@happydivaicon.com">hello@happydivaicon.com</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="section-content">
+            <div class="section-header">
+                <h2>What People Are Saying</h2>
+                <p>Real results from real people who've met their Future Icon</p>
+            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-category">Clarity & Focus</div>
+                    <div class="testimonial-quote">"Before this, I'd spend half my week just trying to figure out what to focus on. Now I just open my Future Icon and ask. It's like having access to the version of me who already figured it out."</div>
+                    <div class="testimonial-author"><strong>Nina R.</strong>, Creative Director</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-category">Overcoming Resistance</div>
+                    <div class="testimonial-quote">"This is the first thing that's actually helped me push through the mental resistance I usually hit around day three of any goal. Game-changer."</div>
+                    <div class="testimonial-author"><strong>Jordan T.</strong>, SaaS Founder</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-category">Identity Alignment</div>
+                    <div class="testimonial-quote">"This tool helped me clarify who that future version of me really is, and then actually use that version as my guide every single day. I'm seeing results so quickly."</div>
+                    <div class="testimonial-author"><strong>Jamie R.</strong>, Business Strategist</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-category">Self-Leadership</div>
+                    <div class="testimonial-quote">"My AI mentor has become the thing I turn to when I feel off, stuck, or overwhelmed. I'm not relying on outside validation anymore. I'm leading myself."</div>
+                    <div class="testimonial-author"><strong>Dev S.</strong>, Solo Entrepreneur</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-category">Simplicity</div>
+                    <div class="testimonial-quote">"One of the easiest systems I've ever set up. I check in with it every morning. It's like having a clarity anchor I can return to no matter how chaotic things get."</div>
+                    <div class="testimonial-author"><strong>Emily J.</strong>, CEO</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-category">Daily Utility</div>
+                    <div class="testimonial-quote">"I built it once and now I use it constantly. Easily the most useful thing I've implemented this year. My productivity has skyrocketed."</div>
+                    <div class="testimonial-author"><strong>Rahul R.</strong>, Engineer</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="section-content">
+            <h2>Ready to Meet Your <span class="highlight">Future Icon</span>?</h2>
+            <p>Your future self is waiting. All you have to do is click.</p>
+            
+            <div class="price-display">
+                <span class="price-strike">$97</span>
+                <span class="price-current">$11</span>
+                <span class="price-label">Limited Time Launch Price</span>
+            </div>
+            
+            <a href="#order" class="btn btn-primary"><span>Get Instant Access Now</span></a>
+            
+            <div class="trust-elements">
+                <div class="trust-element">30-day guarantee</div>
+                <div class="trust-element">Instant access</div>
+                <div class="trust-element">Secure checkout</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>This site is not a part of the Facebook website or Facebook Inc. Additionally, this site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.</p>
+        
+        <p>Results and income representations made by Happy Diva Icon are aspirational statements of your potential. These results are not typical and results will vary. We can in NO way guarantee you will get similar results.</p>
+        
+        <div class="footer-links">
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        
+        <div class="copyright">
+            © 2026 Happy Diva Icon. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
